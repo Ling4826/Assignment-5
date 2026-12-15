@@ -15,13 +15,7 @@ class _SecondPageState extends State<SecondPage> {
         title: Text("Second Page"),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
-      body: Center(
-        child: Column(
-          children: [
-            Text("Second Page"),
-          ],
-        ),
-      ),
+      body: Center(child: Column(children: [Text("Second Page")])),
     );
   }
 }

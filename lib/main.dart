@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:pageconnection/secondpage.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,9 +12,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Page Connection Demo',
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
+      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
       home: const MyHomePage(title: 'Page Connection'),
     );
   }
@@ -34,15 +33,18 @@ class _MyHomePageState extends State<MyHomePage> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text(widget.title),
       ),
       body: Center(
-        child: Column(
-          children: [
-            Text("Main Page"),
-          ],
-        ),
+        child: Column(children: [Text("Main Page"), buttoSecondPage(context)]),
       ),
     );
   }
+
+  Widget buttoSecondPage(BuildContext context) => TextButton(
+    onPressed: () => Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => SecondPage()),
+    ),
+    child: Text("to s2 p"),
+  );
 }

@@ -15,13 +15,7 @@ class _ThirdpageState extends State<Thirdpage> {
         title: Text("Third Page"),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
-      body: Center(
-        child: Column(
-          children: [
-            Text("Third Page Text"),
-          ],
-        ),
-      ),
+      body: Center(child: Column(children: [Text("Third Page Text")])),
     );
   }
 }

@@ -30,7 +30,6 @@ class _ThirdpageState extends State<Thirdpage> {
     );
   }
 
-  // Exercise 2: กลับหน้าแรกสุด โดยปิดทุกหน้าที่ซ้อนอยู่
   Widget btntoMainPage(BuildContext context) => TextButton(
     onPressed: () => Navigator.popUntil(context, (route) => route.isFirst),
     child: Text("Go to Main Page"),

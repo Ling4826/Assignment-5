@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'thirdpage.dart';
+
 class SecondPage extends StatefulWidget {
   const SecondPage({super.key});
 
@@ -15,7 +17,29 @@ class _SecondPageState extends State<SecondPage> {
         title: Text("Second Page"),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
-      body: Center(child: Column(children: [Text("Second Page")])),
+      body: Center(
+        child: Column(
+          children: [
+            Text("Second Page"),
+            btntoMainPage(context),
+            btntoThirdPage(context),
+          ],
+        ),
+      ),
     );
   }
+
+  // Exercise 2: กลับหน้าแรกสุด โดยปิดทุกหน้าที่ซ้อนอยู่
+  Widget btntoMainPage(BuildContext context) => TextButton(
+    onPressed: () => Navigator.popUntil(context, (route) => route.isFirst),
+    child: Text("Go to Main Page"),
+  );
+
+  Widget btntoThirdPage(BuildContext context) => TextButton(
+    onPressed: () => Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => Thirdpage()),
+    ),
+    child: Text("Go to Third Page"),
+  );
 }

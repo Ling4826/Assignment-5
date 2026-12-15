@@ -23,6 +23,7 @@ class _SecondPageState extends State<SecondPage> {
             Text("Second Page"),
             btntoMainPage(context),
             btntoThirdPage(context),
+            btnBack(context),
           ],
         ),
       ),
@@ -41,5 +42,10 @@ class _SecondPageState extends State<SecondPage> {
       MaterialPageRoute(builder: (context) => Thirdpage()),
     ),
     child: Text("Go to Third Page"),
+  );
+
+  Widget btnBack(BuildContext context) => TextButton(
+    onPressed: () => Navigator.pop(context),
+    child: Text("Go Back"),
   );
 }

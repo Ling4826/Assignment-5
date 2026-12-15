@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:pageconnection/secondpage.dart';
+import 'package:pageconnection/thirdpage.dart';
 
 void main() {
   runApp(const MyApp());
@@ -33,9 +34,16 @@ class _MyHomePageState extends State<MyHomePage> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+        title: Text(widget.title),
       ),
       body: Center(
-        child: Column(children: [Text("Main Page"), buttoSecondPage(context)]),
+        child: Column(
+          children: [
+            Text("Main Page"),
+            buttoSecondPage(context),
+            buttoThirdPage(context),
+          ],
+        ),
       ),
     );
   }
@@ -47,4 +55,16 @@ class _MyHomePageState extends State<MyHomePage> {
     ),
     child: Text("to s2 p"),
   );
+
+  Widget buttoThirdPage(BuildContext context) {
+    return TextButton(
+      onPressed: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute(builder: (context) => Thirdpage()),
+        );
+      },
+      child: Text("Go to ThirdPage"),
+    );
+  }
 }

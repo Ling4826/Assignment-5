@@ -4,7 +4,7 @@ import 'thirdpage.dart';
 
 class SecondPage extends StatefulWidget {
   final int studentid;
-  const SecondPage({super.key,required this.studentid});
+  const SecondPage({super.key, required this.studentid});
 
   @override
   State<SecondPage> createState() => _SecondPageState();
@@ -40,9 +40,13 @@ class _SecondPageState extends State<SecondPage> {
   Widget btntoThirdPage(BuildContext context) => TextButton(
     onPressed: () => Navigator.push(
       context,
-      MaterialPageRoute(builder: (context) => Thirdpage()),
+      MaterialPageRoute(
+        builder: (context) =>
+            Thirdpage(num: 2, text: 'from second page',
+            boolean: false),
+      ),
     ),
-    child: Text("Go to Third Page"),
+      child: Text("Go to Third Page"),
   );
 
   Widget btnBack(BuildContext context) => TextButton(

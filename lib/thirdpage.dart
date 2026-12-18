@@ -3,7 +3,15 @@ import 'package:material_ui/material_ui.dart';
 import 'secondpage.dart';
 
 class Thirdpage extends StatefulWidget {
-  const Thirdpage({super.key});
+  final int num;
+  final String text;
+  final bool boolean;
+  const Thirdpage({
+    super.key,
+    required this.num,
+    required this.text,
+    required this.boolean,
+  });
 
   @override
   State<Thirdpage> createState() => _ThirdpageState();
@@ -21,6 +29,9 @@ class _ThirdpageState extends State<Thirdpage> {
         child: Column(
           children: [
             Text("Third Page"),
+            Text('num: ${widget.num}'),
+            Text('text: ${widget.text}'),
+            Text('boolean: ${widget.boolean}'),
             btntoMainPage(context),
             btntoSecondPage(context),
             btnBack(context),

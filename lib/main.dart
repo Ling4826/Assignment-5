@@ -64,7 +64,8 @@ class _MyHomePageState extends State<MyHomePage> {
       onPressed: () {
           Navigator.push(
             context,
-            MaterialPageRoute(builder: (context) => Thirdpage()),
+            MaterialPageRoute(builder: (context) => Thirdpage(num: 0,text: 'from main page', boolean: true),
+          ),
           );
       },
       child: Text("Go to ThirdPage"),

@@ -53,19 +53,23 @@ class _MyHomePageState extends State<MyHomePage> {
     onPressed: () => Navigator.push(
       context,
       MaterialPageRoute(builder: (context) => SecondPage()),
-    ),
+    ).then((value) {
+      print("Back from Page 2 to Main Page");
+    }),
     child: Text("to s2 p"),
   );
 
   Widget buttoThirdPage(BuildContext context) {
     return TextButton(
       onPressed: () {
-        Navigator.push(
-          context,
-          MaterialPageRoute(builder: (context) => Thirdpage()),
-        );
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => Thirdpage()),
+          );
       },
       child: Text("Go to ThirdPage"),
     );
   }
+
+  // Widget btntForthPage()=> TextButton(onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (context) => ForthPage())), child: Text("Go to page 4"));
 }

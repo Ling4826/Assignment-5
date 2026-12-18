@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:pageconnection/secondpage.dart';
 import 'package:pageconnection/thirdpage.dart';
+import 'package:pageconnection/forthpage.dart';
 
 void main() {
   runApp(const MyApp());
@@ -43,6 +44,7 @@ class _MyHomePageState extends State<MyHomePage> {
             Text("Main Page"),
             buttoSecondPage(context),
             buttoThirdPage(context),
+            buttoForthPage(context),
           ],
         ),
       ),
@@ -72,5 +74,17 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 
-  // Widget btntForthPage()=> TextButton(onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (context) => ForthPage())), child: Text("Go to page 4"));
+  Widget buttoForthPage(BuildContext context) {
+    return TextButton(
+      onPressed: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => ForthPage(telephonenumber: 444444),
+          ),
+        );
+      },
+      child: Text("Go to Forth Page"),
+    );
+  }
 }

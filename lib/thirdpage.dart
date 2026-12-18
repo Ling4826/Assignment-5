@@ -38,7 +38,7 @@ class _ThirdpageState extends State<Thirdpage> {
   Widget btntoSecondPage(BuildContext context) => TextButton(
     onPressed: () => Navigator.push(
       context,
-      MaterialPageRoute(builder: (context) => SecondPage()),
+      MaterialPageRoute(builder: (context) => SecondPage(studentid: 11111,)),
     ),
     child: Text("Go to Second Page"),
   );

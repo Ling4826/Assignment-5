@@ -52,7 +52,7 @@ class _MyHomePageState extends State<MyHomePage> {
   Widget buttoSecondPage(BuildContext context) => TextButton(
     onPressed: () => Navigator.push(
       context,
-      MaterialPageRoute(builder: (context) => SecondPage()),
+      MaterialPageRoute(builder: (context) => SecondPage(studentid: 11111,)),
     ).then((value) {
       print("Back from Page 2 to Main Page");
     }),
